@@ -8,6 +8,22 @@
 
 **NovelGraph** 是一个极简的无边界（无限画布）关系图工具，适合用来梳理小说人物关系，也可以用于其他需要展示实体之间关系的场景。它基于 Tauri 2 构建，是一款轻量的桌面应用。
 
+### 界面截图
+
+以小说《秦腔》的人物关系图为例：
+
+![《秦腔》人物关系图全览（含缩略导航图）](docs/screenshots/overview.png)
+
+*全图概览：无边界画布与缩略导航图*
+
+![选中人物节点并打开属性面板](docs/screenshots/inspector.png)
+
+*选中节点“夏天义”：高亮关联关系，右侧属性面板可编辑名称、副标题、分组、色标和描述*
+
+![分组 / 阵营管理面板](docs/screenshots/factions.png)
+
+*分组 / 阵营管理面板*
+
 ### 功能特点
 
 - **无边界画布**：自由平移、缩放画布，支持适配全图。
@@ -90,6 +106,22 @@ NovelGraph-src/
 ## English
 
 **NovelGraph** is a minimalist, boundary-free (infinite canvas) relationship graph tool. It is designed for mapping character relationships in novels, and works for other use cases where relationships between entities need to be visualized. It is a lightweight desktop application built with Tauri 2.
+
+### Screenshots
+
+Using the character relationship graph of the novel *Qinqiang* (秦腔) as an example:
+
+![Overview of the Qinqiang character relationship graph with the minimap](docs/screenshots/overview.png)
+
+*Overview: the infinite canvas with the minimap*
+
+![A character node selected with the inspector panel open](docs/screenshots/inspector.png)
+
+*Node "夏天义" selected: related relationships are highlighted, and the inspector on the right edits the name, subtitle, group, color and description*
+
+![Faction / group management panel](docs/screenshots/factions.png)
+
+*The faction / group management panel*
 
 ### Features
 
